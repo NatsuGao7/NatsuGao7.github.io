@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Ph.D. Candidate in AI4Science | University of Liverpool
+subtitle: Ph.D. in AI4Science
 profile:
   align: right
   image: prof_pic.jpg
@@ -39,11 +39,9 @@ latest_posts:
 ---
 
 
-I am a Ph.D. candidate in **Computer Science**, focusing on **AI for Science (AI4Science)**, at the **University of Liverpool**, under the supervision of **[Prof. Yalin Zheng](https://scholar.google.com/citations?user=nKCHXTAAAAAJ&hl=en)**, **[Prof. Gregory Y. H. Lip](https://scholar.google.com/citations?user=cqY4wxQAAAAJ&hl=en)**, and **[Dr. Eduard Shantsila](https://www.liverpool.ac.uk/people/eduard-shantsila-2)**. Before pursuing my Ph.D., I completed my Master's degree at the **University of Leeds**. My five years in the United Kingdom have been among the most memorable and formative years of my life, filled with academic exploration, personal growth, and wonderful memories.
+I hold a Ph.D. in **Computer Science** from the **University of Liverpool**, specializing in **AI for Science (AI4Science)**. My doctoral research was supervised by **[Prof. Yalin Zheng](https://scholar.google.com/citations?user=nKCHXTAAAAAJ&hl=en)**, **[Prof. Gregory Y. H. Lip](https://scholar.google.com/citations?user=cqY4wxQAAAAJ&hl=en)**, and **[Dr. Eduard Shantsila](https://www.liverpool.ac.uk/people/eduard-shantsila-2)**. Before pursuing my Ph.D., I completed my master's degree at the **University of Leeds**. My five years in the United Kingdom have been among the most memorable and formative years of my life, filled with academic exploration, personal growth, and wonderful memories.
 
 My research interests lie at the intersection of **Computer Vision, Multimodal Learning, Foundation Models, AI Agents, Explainable Artificial Intelligence (XAI), and Medical AI**. My work focuses on developing interpretable, generalizable, and trustworthy AI systems, with applications in biomedical image analysis.
-
-
 
 
 <style>
