@@ -159,6 +159,16 @@ My research interests lie at the intersection of **Computer Vision, Multimodal L
       <div class="academic-mini-date">May 2026 – Nov. 2026 </div>
     </div>
   </div>
+  
+  <div class="academic-mini-card">
+    <img src="/assets/img/dian.png" alt="Dian Diagnostics">
+    <div class="academic-mini-content">
+      <h3>AI Research Engineer</h3>
+      <a href="https://en.dazd.cn/">Key Laboratory of Digital Technology in Medical Diagnostics of Zhejiang Province at Dian Diagnostics Group Co., Ltd.</a>
+      <div class="academic-mini-date">Dec 2026 – Present </div>
+    </div>
+  </div>
+
 
 </section>
 
