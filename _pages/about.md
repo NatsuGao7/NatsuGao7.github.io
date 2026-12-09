@@ -127,7 +127,7 @@ My research interests lie at the intersection of **Computer Vision, Multimodal L
     <div class="academic-mini-content">
       <h3>Ph.D. in Health Data Science</h3>
       <a href="https://www.liverpool.ac.uk/">University of Liverpool</a>
-      <div class="academic-mini-date">Jan. 2023 – Jan. 2027 (Expected)</div>
+      <div class="academic-mini-date">Jan. 2023 – Present (Viva Passed on 23 Nov. 2026)</div>
     </div>
   </div>
 
